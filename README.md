@@ -23,7 +23,7 @@
 | 项目 | 简介 |
 | --- | --- |
 | **[MyFirstCharacter](https://github.com/EleinaK/MyFirstCharacter)** | 《杀戮尖塔 2》阿尔托莉雅·卡斯特角色 Mod  |
-| **[FrameNote](https://github.com/EleinaK/FrameNote)** | Windows 本地视频图文笔记工具：自动转码、场景切分、OCR、截图与图文导出 |
+| **[FrameNote](https://github.com/EleinaK/FrameNote)** | 面向课程/会议录屏的离线视频解析与笔记生成系统（4.2.0）：字幕/OCR/关键帧、离线总结、回看与导出 |
 | **[fgo-voice-fishspeech](https://github.com/EleinaK/fgo-voice-fishspeech)** | 角色语音 · fish-speech 模板与批量生成（日语原声 / 中文版） |
 | **[fgo-voice-distill](https://github.com/EleinaK/fgo-voice-distill)** | 角色语音 · 语料蒸馏与数据构建：批量 TTS、RVC 训练集、试听包与验收 |
 | **[duplex](https://github.com/Eric-huang799/duplex)** | 合作项目：人与 AI 共用的浏览器（核心贡献者） |
